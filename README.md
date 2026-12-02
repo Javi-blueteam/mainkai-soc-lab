@@ -2,7 +2,7 @@
 
 I am building, attacking and defending the network of a fictional company, and documenting every step as a SOC analyst would. Each sprint explores a different specialty (detection engineering, DFIR, threat intelligence) to find where I want to go deeper.
 
-![Lab architecture](docs/lab-architecture.png)
+<img src="docs/lab-architecture.png" alt="Lab architecture" width="800">
 
 ## The company
 Mainkai Logistik is a fictional 10-person freight forwarder in Frankfurt. The lab rebuilds
